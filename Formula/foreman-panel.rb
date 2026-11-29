@@ -58,8 +58,8 @@ class ForemanPanel < Formula
   # A formula bumped ahead of its tag points at a 404 that Homebrew reports as a download
   # failure, with no hint that the release simply is not out yet. The full ritual is under
   # "Bumping the formula after a release" in this tap's README.
-  url "https://github.com/oferaharon/foreman/archive/refs/tags/v0.7.0.tar.gz"
-  sha256 "c2c8112435872c353fb95993a52f67e12e654387a0bc59465c0e23a7e9d47be5"
+  url "https://github.com/oferaharon/foreman/archive/refs/tags/v0.8.0.tar.gz"
+  sha256 "42e900b758723af0d63743f9d4f597d1c4f1363bb3ac00d56f633b0029f752bb"
 
   license "MIT"
 
